@@ -28,6 +28,9 @@ cd src/frontend && npm run lint
 
 # Frontend build
 cd src/frontend && npm run build
+
+# Frontend tests (Vitest + React Testing Library; no backend needed, fetch is mocked)
+cd src/frontend && npm test
 ```
 
 The Aspire dashboard URL is printed at startup — use it to find service endpoints. Aspire assigns a dynamic port to the Vite dev server on each run.

@@ -74,3 +74,7 @@ jobs:
       - name: Build
         working-directory: src/frontend
         run: npm run build
+
+      - name: Test
+        working-directory: src/frontend
+        run: npm test
