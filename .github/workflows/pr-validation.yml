@@ -27,13 +27,13 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Restore
-        run: dotnet restore src/SherlockHolmes.sln
+        run: dotnet restore src/SherlockHolmes.slnx
 
       - name: Check formatting
-        run: dotnet format src/SherlockHolmes.sln --verify-no-changes --no-restore
+        run: dotnet format src/SherlockHolmes.slnx --verify-no-changes --no-restore
 
       - name: Build
-        run: dotnet build src/SherlockHolmes.sln -c Release --no-restore
+        run: dotnet build src/SherlockHolmes.slnx -c Release --no-restore
 
       - name: Detect test projects
         id: detect-tests
@@ -46,7 +46,7 @@ jobs:
 
       - name: Test
         if: steps.detect-tests.outputs.found == 'true'
-        run: dotnet test src/SherlockHolmes.sln -c Release --no-build
+        run: dotnet test src/SherlockHolmes.slnx -c Release --no-build
 
   frontend:
     name: Frontend (Node)

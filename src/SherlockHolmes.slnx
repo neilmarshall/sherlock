@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="frontend/frontend.esproj">
+    <Build Solution="*|Any CPU" />
+  </Project>
+  <Project Path="SherlockHolmes.Api/SherlockHolmes.Api.csproj" />
+  <Project Path="SherlockHolmes.AppHost/SherlockHolmes.AppHost.csproj" />
+  <Project Path="SherlockHolmes.Migration/SherlockHolmes.Migration.csproj" />
+  <Project Path="SherlockHolmes.UnitTests/SherlockHolmes.UnitTests.csproj" />
+</Solution>
