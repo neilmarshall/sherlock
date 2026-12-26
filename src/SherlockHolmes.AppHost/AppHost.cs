@@ -6,12 +6,12 @@ var blobs = storage.AddBlobs("blobs");
 
 var useLocalLlm = bool.TryParse(builder.Configuration["UseLocalLlm"], out var ull) && ull;
 
-var migration = builder.AddProject<Projects.SherlockHolmes_Migration>("migration")
+var migration = builder.AddDotnetProject("migration", "../SherlockHolmes.Migration/SherlockHolmes.Migration.csproj")
     .WithReference(tables)
     .WithReference(blobs)
     .WaitFor(tables);
 
-var api = builder.AddProject<Projects.SherlockHolmes_Api>("api")
+var api = builder.AddDotnetProject("api", "../SherlockHolmes.Api/SherlockHolmes.Api.csproj")
     .WithReference(tables)
     .WithReference(blobs)
     .WaitFor(migration)
