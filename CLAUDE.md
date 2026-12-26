@@ -21,7 +21,7 @@ dotnet user-secrets set "Parameters:foundry-deployment" "<deployment-name>"
 dotnet run --project src/SherlockHolmes.AppHost
 
 # Build .NET projects
-dotnet build src/SherlockHolmes.sln
+dotnet build src/SherlockHolmes.slnx
 
 # Frontend lint
 cd src/frontend && npm run lint
