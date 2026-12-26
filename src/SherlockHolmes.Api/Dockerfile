@@ -9,7 +9,7 @@ COPY src/frontend/ ./
 RUN npm run build
 
 # --- api build ---
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS api-build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS api-build
 WORKDIR /api
 COPY src/Directory.Build.props src/Directory.Packages.props ./
 COPY src/SherlockHolmes.Api/SherlockHolmes.Api.csproj ./
@@ -21,7 +21,7 @@ RUN dotnet publish SherlockHolmes.Api.csproj \
     --no-restore
 
 # --- runtime ---
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 WORKDIR /app
 COPY --from=api-build /publish ./
 COPY --from=frontend /frontend/dist ./wwwroot

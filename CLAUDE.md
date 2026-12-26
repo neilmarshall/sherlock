@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Build & Run
 
-**Prerequisites:** .NET 10 SDK, Node.js 20+, Docker (for Azurite emulator), an Azure AI Foundry chat-completion deployment (required for the chat assistant).
+**Prerequisites:** .NET 11 SDK, Node.js 20+, Docker (for Azurite emulator), an Azure AI Foundry chat-completion deployment (required for the chat assistant).
 
 **Required user secrets** (set once on the AppHost project; the API will fail to start without them):
 

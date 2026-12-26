@@ -21,10 +21,10 @@ jobs:
       - name: Check out code
         uses: actions/checkout@v4
 
-      - name: Set up .NET 10 SDK
+      - name: Set up .NET 11 SDK
         uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '10.0.x'
+          dotnet-version: '11.0.x'
 
       - name: Restore
         run: dotnet restore src/SherlockHolmes.slnx
