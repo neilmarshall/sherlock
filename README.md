@@ -4,7 +4,7 @@ A Victorian-themed web app that serves randomly selected Sherlock Holmes short s
 
 ## Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
+- [.NET 11 SDK](https://dotnet.microsoft.com/download)
 - [Node.js 20+](https://nodejs.org/)
 - [Docker](https://www.docker.com/) (required for running locally using the Azurite storage emulator)
 - An [Azure AI Foundry](https://ai.azure.com/) chat-completion deployment (e.g. `gpt-4o-mini`) — used by the in-app chat assistant. The API will fail to start if these credentials are not configured.
